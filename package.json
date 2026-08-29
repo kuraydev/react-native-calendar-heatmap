@@ -1,7 +1,7 @@
 {
   "name": "react-native-calendar-heatmap",
   "author": "ayooby",
-  "version": "0.1.3",
+  "version": "0.2.5",
   "description": "heatmap component for react-native, inspired by github's contribution graph",
   "bugs": {
     "url": ""
@@ -23,10 +23,20 @@
   "license": "MIT",
   "dependencies": {
     "lodash": "^4.17.10",
-    "prop-types": "^15.6.1",
-    "react-native-svg": "^6.5.2"
+    "prop-types": "^15.6.1"
   },
   "files": [
-    "dist"
-  ]
+    "lib"
+  ],
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-native": ">=0.64.0",
+    "react-native-svg": ">=12.0.3"
+  },
+  "exports": {
+    ".": {
+      "default": "./lib/src/CalendarHeatmap.js"
+    },
+    "./package.json": "./package.json"
+  }
 }
